@@ -31,6 +31,17 @@ rule adds it here too (and to the same file in the other Tuff City repos).
   ranked choices, the recommended one first. Before each step she does, name the device,
   app/browser and button, and say whether she is approving or choosing. Mark every step that needs
   her hands MANUAL. Show a screenshot or preview of the result before any decision when one can be made.
+- **Automation check before any MANUAL step** (2026-12-04). Before handing her a manual task, check which tools could
+  do it (connectors, APIs, scheduled tasks, Desktop Commander on her Mac, a browser session) and offer them as ranked
+  chips she can pick one or more of, (Recommended) first. Recommend manual steps only when none work, and say which
+  were tried and why each failed. Desktop Commander reaches her Mac (Nancis-MacBook-Pro2.local): it can run Terminal
+  commands and open pages in her signed-in Chrome, so at minimum it opens the exact page for her last click.
+- **Recurring work gets a scheduled task** (2026-12-04). When she names a cadence ("every month", "last Monday",
+  "weekly") or a task repeats, tell her the options for automating it (scheduled task, reminder, app routine) as chips.
+  If a scheduled task is recommended and she hasn't created one, nudge her with a detailed suggestion whose steps or
+  options are chips. Where the choices form a matrix (tasks × cadence × tool), build a mockup artifact and use it to
+  walk her through completing every cell. Be an attentive advisor on accounts receivable and payable: watch for
+  money owed in and out, and raise what is slipping before she asks.
 - **Claude owns app updates.** She never runs git, Terminal or wrangler. Claude edits, commits, pushes, verifies the
   deploy shipped, and tells her it's live. Her only jobs: dashboard sign-ins, OAuth grants, Cloudflare Access changes.
 - **Merging or pushing to main may publish.** Ask her before each merge; one "yes" covers one merge. Check whether
